@@ -1,0 +1,107 @@
+/* Estilo Geral da pagina*/
+body {
+     font-family: Arial, Helvetica, sans-serif;
+     background-color: #ffffff;
+     margin: 0;
+}
+/* menu de navegação*/
+/*barra em cima*/
+.menu {
+    background-color: oklab(36.992999999999995% 0.00228 -0.18741);/*cor de fundo do menu*/
+    text-align: center;/* centraliza items no meio*/
+    padding: 15px 0;/* espaço interno*/
+    position: fixed;/*menu fica fixo no topo ao rolar a pagina*/
+    width: 100%;/* ocupa toda a largura*/
+    top: 0;/* fixa mo topo*/
+    left: 0;
+    z-index: 10;
+}
+.menu ul {
+    list-style: none;/*remove marcadores da lista */
+    margin: 0;
+    padding: 0;
+}
+.menu li {
+    display: inline;/*items lado a lado*/
+    margin: 0 15px;/*espaco entre os items*/
+}
+/*letras de cima*/
+.menu a {
+    color: #ffffff;/*cor do texto*/
+    text-decoration: none;/*remove sublunhado*/
+    font-weight: bold;
+}
+.menu a:hover {
+    text-decoration: underline;
+    color: #f5fc6e;
+}
+.sobre {
+    background: linear-gradient(135deg, #3f5061 0%, #000000 100%);
+    padding: 80px 20px;
+}
+.container-sobre {
+    display: flex;/*ativa o flexbox para alinhar colunas lado a lado*/
+    align-items: center;/*alinha verticalmente no centro*/
+    justify-content: center;/* contraliza horizontalmente*/
+    gap: 40px;/*espaço entre as imagems e textos*/
+   flex-wrap: wrap;/*faz os elementos quebrarem linha em telas menores*/
+}
+/*coluna de texto*/
+.sobre-texto {
+    max-width: 600px;/* limita a alrgura do texto para melhorleitura*/
+}
+/*estio titulo principal da seção*/
+.sobre-texto h2{
+    color: blue;/* cor do título*/
+    margin-bottom: 20px;/*espaço a baixo do titulo*/
+    font-size: 2em;/* tamanho maior do texto*/
+}
+/*subtitulo*/
+.sobre-texto h3 {
+    color: blue;
+    margin-top: 30px;/* espaço acima do subtitulo*/
+    margin-bottom: 20px;/* espaço acima do subtitulo*/
+}
+/*Container dos cards de valores*/
+.valores{
+    display: flex;/*flexbox para alinhar os cards*/
+    flex-wrap: wrap;/*quebra a linha em telas menores*/
+    gap: 20px;/*espaço entre os cards*/
+}
+/*cada card de valor*/
+.valor-card{
+    background-color: #f4f4f4;/*fundo branco em destaque*/
+    padding: 20px;/*espaço interno do card*/
+    border-radius: 10px;/*bordas arredondadas*/
+    flex: 1 1 200px;/*responsivo: ocupa espaço e se ajusta*/
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);/*sombra leve*/
+}
+.contato-form {
+    max-width: 600px;/*largura maxima do formulario*/
+    margin: 80px auto;/*centraliza horizontalmentee da espaço vertical*/
+    padding: 30px;/*espaçamento interno*/
+    border-radius: 10px;/*bordinhas arredondadas*/
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);/*sombra suave*/
+    text-align: left;/*alinhar textos a esquerda*/
+}
+.img-de-cima{
+    position: relative;/* para posicionar o conteudo sobre a imagem*/
+    width: 100%;
+    height: 50vh;/*ocupa toda ou parcial a altura da tela*/
+    overflow: hidden;/*evita q a img ultrapasse a seção*/
+}
+.imagem-lado {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    float: right;
+    position: relative;
+    top: 250px;
+    left: 75px;
+}
+.sobre-texto p {
+    color: #ffffff;
+}
+.valor-card p {
+    color: black;
+}
